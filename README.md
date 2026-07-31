@@ -22,15 +22,6 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
 
-## 📫 Let's Connect
-
-I'm always interested in collaborating on innovative AI projects, discussing tech trends, or exploring opportunities in GenAI and FinTech. Feel free to reach out!
-
-- 📧 Email: steelmax666@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/vishalginni](https://www.linkedin.com/in/vishalginni/)
-
----
-
 <div align="center">
 
 *"Building the future, one AI agent at a time"* 🚀
